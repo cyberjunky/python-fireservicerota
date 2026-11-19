@@ -1,6 +1,6 @@
 [project]
 name = "pyfireservicerota"
-version = "0.0.50"
+version = "0.0.51"
 description = "Python 3 API wrapper for FireServiceRota/BrandweerRooster"
 authors = [
     {name = "cyberjunky", email = "ron@cyberjunky.nl"},
