@@ -3,7 +3,7 @@ name = "pyfireservicerota"
 version = "0.0.51"
 description = "Python 3 API wrapper for FireServiceRota/BrandweerRooster"
 authors = [
-    {name = "Ron Klinkien", email = "ron@cyberjunky.nl"},
+    {name = "cyberjunky", email = "ron@cyberjunky.nl"},
 ]
 dependencies = [
     "pytz",
